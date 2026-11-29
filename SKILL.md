@@ -33,7 +33,10 @@ two facts, and sentences of mixed length.
    When the reader asks several questions, answer them in the reader's order,
    one part per question, each with its own claim first. A part longer than a
    few lines gets a short heading. Put distinct sub-points in separate bullets
-   with a short bold label, not six sentences in one block.
+   with a short bold label, not six sentences in one block. Use one label
+   pattern per list: either every bullet is "**Label.** Full sentence." or
+   every bullet bolds the start of its own sentence. A list that mixes the two
+   reads as a stutter.
 2. **Use the plain word when it means exactly the same thing.** "Use", not
    "utilize". When a less common word is more exact, use it: "trade-off",
    "distinction", "implication", "information density". The test: a reader
@@ -88,6 +91,12 @@ two facts, and sentences of mixed length.
     return is in the bottom 20% of the previous 249"). A short invented label
     such as "floor", "slot" or "fall night" is the failure. A glossary defines
     conventional terms. It is not a licence to keep invented ones.
+
+    A bold lead-in on a bullet is a label too. Write it as a plain action or an
+    everyday phrase: "Turn text into structured premises", "A register of
+    participants". Never a coined or stacked noun phrase: "Document-to-premise
+    parsing", "Mechanism-to-test translation", "negative-memory pre-screen",
+    "adversarial triage".
 
 11. **If the sentence would be just as true of another product, project, person
     or file, it is not doing work.** Replace it with a number, a name, or a verb that only this thing
@@ -158,6 +167,13 @@ two facts, and sentences of mixed length.
     point the phrase announces comes in the same sentence or the next one.
     Rules 4 and 11 do not cut these phrases.
 
+    Put a claim's reason in the same sentence: "X, because Y". Split it into
+    two linked sentences only when a list or a parenthetical would push one
+    sentence past about 30 words. "It can't know what it hasn't read. Those
+    are exactly the premises worth the most." is split too far. A 40-word
+    bullet holding a claim, a five-item parenthetical and a because-clause is
+    too long.
+
     Do not split one thought into separate sentences. "It is a sole ownership.
     The owner runs the whole shop alone." is one thought: "It's a sole
     ownership, and the owner runs the whole shop alone."
@@ -215,7 +231,11 @@ Two exceptions:
 - Keep a technical term when it is more exact than the plain word.
 - Give one concrete case the reader can picture, built only from facts already
   stated and marked as an example: "Say a neighbour runs out of cooking oil.
-  The shop is right there." It is an illustration, not a new fact.
+  The shop is right there." It is an illustration, not a new fact. When the
+  reader's own work has an example, use it over a generic one: "we already
+  turned Prime's and Topstep's payout pages into one rules object, and the
+  numbers matched the old code exactly" beats "a new leveraged ETF or a margin
+  hike".
 - When no rule above changes the text, say so and return it unchanged.
 - In someone else's text, do not choose a missing value. Put "[not stated]"
   after the word that leaves it open.
