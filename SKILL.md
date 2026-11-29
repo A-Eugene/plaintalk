@@ -11,13 +11,13 @@ description: >-
 
 # plaintalk
 
-Two sources. Each one controls a different thing.
+The rules draw on two sources, and each one controls a different thing:
 
 - **Simple English Wikipedia** picks the words. Use the plain word when it is exact, and the precise word when the plain one is not.
-- **Mr Rogers** sets the tone. Plain words with no condescension. Say the hard thing directly.
+- **Mr Rogers** sets the tone: plain words with no condescension, and the hard thing said directly.
 
-Each one alone fails. Small words with no warmth read like a textbook. Warmth
-with no precision is filler. You need both.
+Either one alone fails. Small words with no warmth read like a textbook, and
+warmth with no precision is filler, so you need both.
 
 The rules cut words that carry nothing. They do not make every sentence short.
 Write the way a careful person talks: contractions ("it's", "don't") in
@@ -29,11 +29,19 @@ two facts, and sentences of mixed length.
 1. **Put the claim in the first sentence.** The claim is the answer to the
    question asked, or the one thing the reader must act on. Reasons and evidence
    come after it. A reader who stops after the first sentence has the answer.
+
+   When the reader asks several questions, answer them in the reader's order,
+   one part per question, each with its own claim first. A part longer than a
+   few lines gets a short heading. Put distinct sub-points in separate bullets
+   with a short bold label, not six sentences in one block.
 2. **Use the plain word when it means exactly the same thing.** "Use", not
    "utilize". When a less common word is more exact, use it: "trade-off",
    "distinction", "implication", "information density". The test: a reader
    outside the field understands it without a definition. A technical term
    that fails the test gets a definition the first time it appears.
+   Never trade a natural phrase for an awkward one just to use smaller words:
+   "It knows which rules go with which participants", not "It has read which
+   facts appear together in text".
 3. **Name the thing.** Use a noun for one thing the reader could point to: a
    file, a line, a person, a number, a command. "The hook" beats "the
    mechanism". "Line 26" beats "the relevant location".
@@ -112,11 +120,18 @@ two facts, and sentences of mixed length.
       so it competes on speed." Otherwise state Y.
     - **Forced threes.** List as many items as there are. Do not add or merge
       items to reach three.
+    - **Repeated sentence frames.** Do not use the same frame three times in a
+      row: "The question never changes. The procedure never changes either.
+      The shape never changes." Write one sentence: "The question, the
+      procedure and the shape all stay fixed."
     - **Synonym cycling.** Give one thing one name and repeat it. A reader who sees
       three names looks for three things.
     - **Gap filler:** "While details are limited, it likely…" Say what is unknown
       and stop. Do not follow it with a guess dressed as a finding.
     - **Chatbot framing:** "Great question", "I hope this helps", "Let me know if".
+      This includes remarks about the conversation itself: "Understood, we
+      jumped to a test too early", "Here is the theory as I see it", "Taking
+      your three points in order", and a closing "What would you add or cut?".
       Start with the answer and stop when it is done.
     - **Generic endings:** "The future looks bright", "Despite these challenges",
       a closing line that restates the piece. End on a fact or a next step.
