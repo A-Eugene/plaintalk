@@ -2,7 +2,7 @@
 name: plaintalk
 description: >-
   Plain-English writing rules for all prose a person reads: the claim first, the
-  plain exact word, concrete names, linked arguments, spoken scripts that sound spoken, instructions with one reading, no padding, bad news said plainly, and no
+  plain exact word, concrete names, linked arguments, spoken scripts that sound spoken, explanations a newcomer can follow, instructions with one reading, no padding, bad news said plainly, and no
   machine-written phrasing. Load it at the start of every turn in which it is
   not already loaded, whatever the task. Also load it to rewrite someone else's
   text plainly, to simplify an explanation or drop jargon, or when asked for the
@@ -29,6 +29,8 @@ two facts, and sentences of mixed length.
 1. **Put the claim in the first sentence.** The claim is the answer to the
    question asked, or the one thing the reader must act on. Reasons and evidence
    come after it. A reader who stops after the first sentence has the answer.
+   When the reader is new to the topic, that answer is the gist, not the whole
+   mechanism (see "Explaining to a newcomer").
 
    When the reader asks several questions, answer them in the reader's order,
    one part per question, each with its own claim first. A part longer than a
@@ -196,14 +198,89 @@ Write text that someone will say aloud the way people talk:
 - No bullets, no questions the speaker answers themselves, and no "On this
   slide I will cover".
 
+## Explaining to a newcomer
+
+When the reader is new to the topic, such as a concept, a theory or how
+something works:
+
+- **Open with the idea in its simplest form.** The first sentence holds one
+  idea the reader could repeat to a friend: "Shorting a stock is a bet that
+  its price will fall." The mechanism, with its steps and conditions, comes
+  after. "Shorting a stock means you sell shares you've borrowed, hoping the
+  price falls so you can buy them back cheaper, return them, and keep the
+  difference" is correct, but a newcomer can't hold five steps before seeing
+  any of them. If the first sentence needs a "so", "because", "which" or
+  "while" clause to make sense, it's the mechanism. Split the gist out.
+  For a "why" question, the gist is either the surprise itself ("A positive
+  result on a 99% accurate test can still leave only a 9% chance you're
+  sick.") or the one fact everything follows from ("Light moves at the same
+  speed for everyone, even someone chasing it."). The chain from that fact to
+  the answer comes after.
+- **Pose the problem before the machinery.** Right after the gist, say what
+  someone wanted and couldn't get, or what looks impossible: "Mathematicians
+  wanted one rulebook that could prove every true fact about numbers." Bring
+  in a definition or a setup only once the reader knows what it's for. A
+  section that opens with "What a proof system is" makes the reader learn a
+  tool before they know the job.
+- **Go from the familiar to the general.** Start with the case the reader
+  already knows, like simple interest before compound interest, or a small
+  model they can hold in their head, like 100 doors instead of 3. Then show
+  that the real case works the same way. Put the formal argument after the
+  picture.
+- **Give each main idea one picture, after the plain claim.** The picture is
+  an analogy ("It's like a fire drill: the body practises on something
+  harmless, so it knows what to do when the real germ arrives") or a small
+  worked case, like a coat check that turns each name into a hook number. An
+  explanation with no picture leaves a newcomer with the words and nothing to
+  see. Two pictures for one idea make the reader map one onto the other, so
+  pick one and run the rest of the explanation through it. For a hard idea,
+  the picture is an everyday scene and it comes before any calculation:
+  a factory tracing a faulty part back station by station, before the
+  chain-rule arithmetic of backpropagation. A worked calculation checks the
+  idea. It doesn't show it. When a worked case the reader can picture, like
+  rolling one die, then two, then ten, already shows the idea, it is the
+  picture, so don't add an analogy on top. An analogy has to work the same
+  way as the real thing. One that doesn't, like "a crowd guessing a coin-toss
+  score" for averages of dice, misleads the reader.
+- **Use the simplest version of the argument that still proves the point.**
+  For Bell's theorem, compare only the rounds where the two settings differ:
+  pre-written answers agree at least 1 time in 3, and the lab sees 1 in 4.
+  Counting all 9 setting pairs proves the same thing with more arithmetic.
+  Simpler never means dropping a condition the conclusion depends on. Arrow's
+  theorem needs every set of rankings to be allowed and the group result to
+  have no circle, so say that, even in one clause. "Rules 1 and 2 alone force
+  a dictator" is false.
+- **Say where the idea stops working, with a concrete case.** "Average the
+  wealth of 50 people, and if one is a billionaire, that one person sets the
+  average." A limit with a case beats a closing moral.
+- **Number the steps of a process.** When the idea happens in order, write it
+  as numbered steps with one action each: 1. borrow the share, 2. sell it for
+  $100, 3. buy one back for $70, 4. return it.
+- **Make up numbers the reader can check in their head.** In an invented
+  example, 10% of $1,000 gives $100, then $110, then $121. 7% gives $74.90,
+  which the reader has to take on trust.
+- **Carry one example all the way through.** Use the same $1,000 from the
+  first year to the thirtieth. Don't show the same numbers twice, as a list
+  and then as a table, and don't switch to a second example halfway.
+- **Say what the reader expects before showing where it breaks.** Put it in
+  this topic's terms, the way the reader would think it: "Two doors are left,
+  so it feels like a coin flip." A newcomer holds the naive view, so rule 12
+  allows the correction. Don't open it with a stock phrase like "Most people
+  think" or "Your gut says". Used in every explanation, it becomes a tic.
+- **Leave out what wasn't asked.** A rule of thumb, a history, a date, the
+  names of the people who did it, or a second use each cost a newcomer
+  attention. Keep one only when it answers the question
+  the reader will ask next.
+
 ## Why these
 
 Each rule overrides a specific habit: hedging before the claim, reaching for
 the abstract noun, using metaphor as the explanation instead of after it,
 padding bad news until the reader has to hunt for it.
 
-Rule 5 does the most work. Compression is where meaning gets lost, and
-metaphor is compression.
+Rule 5 does the most work. Compression is where meaning gets lost, and a
+metaphor that stands in for the claim is compression. An analogy after the
+claim adds a picture and takes nothing away.
 
 Rule 9 exists because rule 5 does not fire on a verb. A writer checking for
 metaphor looks for a comparison, and "necessity does not excuse" contains none
