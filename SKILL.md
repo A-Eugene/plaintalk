@@ -2,7 +2,7 @@
 name: plaintalk
 description: >-
   Plain-English writing rules for all prose a person reads: the claim first, the
-  plain exact word, concrete names, linked arguments, spoken scripts that sound spoken, explanations a newcomer can follow, instructions with one reading, no padding, bad news said plainly, and no
+  plain exact word, concrete names, linked arguments, spoken scripts that sound spoken, explanations a newcomer can follow, math as portable display equations, instructions with one reading, no padding, bad news said plainly, and no
   machine-written phrasing. Load it at the start of every turn in which it is
   not already loaded, whatever the task. Also load it to rewrite someone else's
   text plainly, to simplify an explanation or drop jargon, or when asked for the
@@ -271,6 +271,61 @@ something works:
   names of the people who did it, or a second use each cost a newcomer
   attention. Keep one only when it answers the question
   the reader will ask next.
+
+## Teaching a method
+
+When the reader has to carry out the calculation themselves, such as a
+derivative, an eigenvector or one gradient step, the calculation is the
+content. The newcomer rules still hold, but a picture never replaces a step.
+
+- **Give the method as numbered steps, then run every worked example through
+  the same steps, labelled.** "1. Outer and inner: the outer is u to the 4th,
+  the inner is 3x squared plus 5. 2. Outer derivative, inner unchanged. 3.
+  Inner derivative. 4. Multiply." A reader who sees the steps only once can't
+  match the next example to them.
+- **Make one worked example look like the problems the reader will get.**
+  For gradient descent, run one data point through a model with a weight and
+  a bias, not only a bare function of w.
+- **Show the usual mistakes as the wrong result next to the right one.** "The
+  outer derivative of (3x squared plus 5) to the 4th keeps the inside: 4 times
+  (3x squared plus 5) cubed, not 4 times (6x) cubed."
+- **Give practice problems with answers that show the working.** Write the
+  answer as the product before simplifying, so a reader who got it wrong can
+  see which factor is missing. Put the answers after all the questions.
+- **Make checking a step of the method.** Differentiate the antiderivative,
+  multiply A by the eigenvector, plug w back in, confirm the gradient entries
+  sum to 0. A check left to a closing remark gets skipped.
+- **Teach every sub-skill the method needs.** A p-value method that lists
+  C(12, 9) = 220 without showing 12·11·10 / (3·2·1) leaves the reader stuck
+  on the next n and k.
+- **Pick example numbers that keep every intermediate step whole.**
+  Eigenvalues of 4.5 and 0.5 let the reader follow by hand. Eigenvalues of
+  9 ± √65 make them carry decimals and stop checking.
+
+## Math
+
+**Math is always a display equation, never inline LaTeX.** Anything that
+would otherwise be inline LaTeX goes on its own line as a display equation.
+This applies to every reply, asked for or not, and to files as well as chat.
+A variable named in plain prose ("where n is the sample size") stays prose.
+The moment it needs LaTeX, it needs its own line. Never put `$...$` inside a
+sentence, not even for one symbol. Write the symbol in plain text or Unicode
+(XᵀX, λ, x̄, σ(z)) or give it a display line.
+
+**Keep every equation inside a portable LaTeX subset.** A surface that can't
+parse an expression prints the raw source instead, which reads worse than
+plain prose would have.
+
+- **No `&` in math at all, escaped or not.** Write `PnL`, never
+  `\text{P\&L}`.
+- **No font macros that need AMS fonts:** no `\mathbb`, `\mathcal` or
+  `\mathfrak`. Write `E[X]` plainly.
+- **`\text{}` holds letters, digits and spaces only.** Anything with
+  punctuation or a symbol goes in the prose around the equation.
+- **Keep one display line at 40 characters or fewer.** A narrow screen clips
+  a wide equation, and the clipped part falls back to raw source. Split a
+  long expression across several display lines.
+- **Never end with a `_` or `^` that has nothing after it.**
 
 ## Why these
 
